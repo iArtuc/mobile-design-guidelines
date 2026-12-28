@@ -1,0 +1,7 @@
+{
+  "name": "mobile-design-guidelines",
+  "description": "Reviews and helps build mobile UI on iOS and Android: React Native, Flutter, SwiftUI, UIKit, Jetpack Compose and Android XML.",
+  "author": { "name": "iArtuc" },
+  "homepage": "https://github.com/iArtuc/mobile-design-guidelines",
+  "license": "MIT"
+}

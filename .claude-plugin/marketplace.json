@@ -1,0 +1,12 @@
+{
+  "name": "mobile-design-guidelines",
+  "description": "Design review and build help for mobile apps",
+  "owner": { "name": "iArtuc" },
+  "plugins": [
+    {
+      "name": "mobile-design-guidelines",
+      "source": "./mobile-design-guidelines",
+      "description": "Reviews and helps build mobile UI on iOS and Android: React Native, Flutter, SwiftUI, UIKit, Jetpack Compose and Android XML."
+    }
+  ]
+}
